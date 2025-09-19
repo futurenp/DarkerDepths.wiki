@@ -25,3 +25,6 @@ A new block, Grimestone, is made of the ancient remains of rock and decayed Glow
 >>* Slime Balls
 >>* Glow Ink Sacs
 >>* Glowshroom Blocks
+
+* Glowspurs
+>* Spawns commonly as vegetation, this plant grabs a hold of anything inside its claws.

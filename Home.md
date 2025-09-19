@@ -1,5 +1,3 @@
-Welcome to the DarkerDepths wiki!
-
-
+### Welcome to the DarkerDepths wiki!
 Info about the mod:
 

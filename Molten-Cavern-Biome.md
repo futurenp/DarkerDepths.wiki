@@ -3,6 +3,12 @@
 
 ## Unique Blocks/Items
 
+* Geyser
+>* Found in layered lava pools.
+>* Boosts players forward in a given facing direction.
+>* Placing magma beneath will double the boost amount.
+>* Powering the Geyser will disable its boost.
+
 * Dead Living Crystal
 >* Stripped of their life long ago, Dead Living Crystal can be found in the Molten Cavern.
 >* Dead Living Crystals can be reawakened by giving them a diamond. Doing this will start their growth into a Living Crystal.

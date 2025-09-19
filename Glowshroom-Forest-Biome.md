@@ -4,10 +4,9 @@ A new block, Grimestone, is made of the ancient remains of rock and decayed Glow
 
 ## Mobs
 
-> * Glowshroom Monster
->> * Aggressive rock monster strung together by a mystical life source.
->> * Stats
->> > * 40HP, 12 Attack Damage
+ * Glowshroom Monster
+> * Aggressive rock monster strung together by a mystical life source.
+> * 40HP, 12 attack damage, attack slam takes time to wind up and can be dodged.
 
 ## Unique Blocks/Items
 

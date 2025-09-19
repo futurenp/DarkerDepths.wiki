@@ -9,7 +9,7 @@
 
 * Living Crystal
 >* Living Crystals proactively spread. A living crystal placed adjacent to any Diamond Ore will replace and grow into that Diamond Ore.
->* Living Crystals like the sweetness of Melons. Placing a Melon adjacent to any Living Crystal will cause the Living Crystal to start its 'burrowing' process. Melons will be turned into stone melons, and slowly, the living crystal will grow inside, until finally it breaks out of its shell, turning into a Crystal Melon, and then the original Living Crystal will have fully left its original block, decaying back to a Dead Living Crystal.
+>* Living Crystals like the sweetness of Melons. Placing a Melon adjacent to any Living Crystal will cause the Living Crystal to start its 'burrowing' process. Melons will be turned into stone melons, and slowly, the living crystal will grow inside, until finally it breaks out of its shell, turning into a Crystal Melon. The original Living Crystal will have fully left its original block, decaying back to a Dead Living Crystal.
 
 
 

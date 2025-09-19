@@ -81,5 +81,9 @@ The Sandy Catacombs is a desolate wasteland. Petrified roots hang from the ceili
 ## Effects
 
 * Paranoia
+>* Heavily increases the fog density around the player. Not as much as blindness, but still very strong.
+>* Randomly, false footsteps can be heard around the player.
+>* Holding any torch in the main or offhand can impact the strength of the fog around the player.
+>* Void Soul Torches are the most impactful, allowing the player to see twice as far.
 
 * Soul Binding

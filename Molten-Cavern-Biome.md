@@ -14,3 +14,4 @@
 * Crystal Melon
 >* Crystal Melons are formed when a Living Crystal and a Melon are placed next to eachother. 
 >* Crystal Melons when used while in the offhand, will supercharge any tool to make it unbreakable, give 20% more attack speed, mining speed, and attack damage, for 5 minutes. (All stat bonuses are adjustable via config)
+>* Crystal Melons can also be found in the Catacombs structure, placed or in chests.

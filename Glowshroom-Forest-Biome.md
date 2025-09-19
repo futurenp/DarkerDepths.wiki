@@ -15,3 +15,13 @@ A new block, Grimestone, is made of the ancient remains of rock and decayed Glow
 > * When worn, it provides light and the user haste 1.
 > * Can be repaired with Glow Grime.
 > * Obtained by a drop from the Glowshroom Monster.
+
+* Glow Grime
+>* Crafted from Glowshrooms, Glowshroom Blocks, dropped from Glimmering Vines and the Glowshroom Monster.
+>* Used to craft many items:
+>>* Glowshroom Lantern
+>>* Glowshroom Lamp
+>>* Grimestone
+>>* Slime Balls
+>>* Glow Ink Sacs
+>>* Glowshroom Blocks

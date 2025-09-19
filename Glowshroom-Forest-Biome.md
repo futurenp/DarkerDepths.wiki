@@ -12,5 +12,6 @@ A new block, Grimestone, is made of the ancient remains of rock and decayed Glow
 ## Unique Blocks/Items
 
 * Glowshroom Cap
-> * When worn provides light and the user haste 1.
+> * When worn, it provides light and the user haste 1.
 > * Can be repaired with Glow Grime
+> * Obtained by a drop from the Glowshroom Monster

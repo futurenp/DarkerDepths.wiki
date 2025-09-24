@@ -75,8 +75,24 @@ The Sandy Catacombs is a desolate wasteland. Petrified roots hang from the ceili
 >* Interacts with the Paranoia Altar and Death Anchor.
 
 * Void Soul Torch
+>* Used to see 2x further in the Paranoia effect when held in the main or offhand.
 
 * Stiletto 
+>* Dagger made from Forsaken Bronze Scrap.
+>* 2.4 attack speed, 5 attack damage, 400 durability.
+>* Right clicking allows the user to dash forward on a 10 second cooldown.
+>* Dashing consumes durability.
+>* Can be enchanted with Swift Strike and Quick Dash.
+
+## Enchantments
+
+* Quick Dash
+>* Reduces the dash cooldown of the Stiletto by 25% per level multiplicative.
+>* Max level of 3.
+
+* Swift Strike
+>* When dashing with the Stiletto, dealing damage while in the dash will recharge the dash cooldown instantly.
+>* Max level of 1.
 
 ## Effects
 

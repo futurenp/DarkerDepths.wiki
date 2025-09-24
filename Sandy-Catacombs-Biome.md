@@ -1,5 +1,5 @@
 ## Generation
-The Sandy Catacombs is a desolate wasteland. Petrified roots hang from the ceiling, aridrock & boulders dot the inner cave landscape. Aridrock, Duskrock, and Packed Mud define the typical blocks found here.
+The Sandy Catacombs is a desolate wasteland. Petrified roots hang from the ceiling, Aridrock & boulders dot the inner cave landscape. Aridrock, Duskrock, and Packed Mud define the typical blocks found here.
 
 ## Structures
 
@@ -34,12 +34,17 @@ The Sandy Catacombs is a desolate wasteland. Petrified roots hang from the ceili
 * Petrified Wood
 >* New wood set that has been petrified after many years.
 >* Can be made by placing a log over a Soul Flame.
->* Minable by pickaxes and axes.
+>* Breakable with pickaxes and axes.
 >* Not flammable.
 
 * Amber
+>* Obtained by breaking Amber Clusters and found in Catacombs chests.
+>* Used to make Void Soul Requiems (crafting first into blocks) and Void Soul Torches.
+>* Right clicking a Void Soul with Amber will prevent it from expiring.
 
 * Porous Petrified Log
+>* Log that continuously grows out amber clusters from its sides.
+>* Craftable and found in large petrified roots hanging from the ceilings in the Sandy Catacombs.
 
 * Forsaken Bronze
 >* Cursed by the presence of the Void Souls, this Forsaken Bronze allows for unnatural abilities. 
@@ -103,3 +108,5 @@ The Sandy Catacombs is a desolate wasteland. Petrified roots hang from the ceili
 >* Void Soul Torches are the most impactful, allowing the player to see twice as far.
 
 * Soul Binding
+>* Given upon death while bound to a Death Anchor.
+>* Unavoidable death will occur after 10 seconds. During that time the player's vision will slowly be consumed as the Death Anchor consumes their soul.

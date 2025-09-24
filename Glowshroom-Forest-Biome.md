@@ -31,4 +31,5 @@
 
 * Glowshrooms
 >* Spawns in clusters of 1-3, multiple can be placed in a single block similar to sea pickles. Doing so will increase the light level produced.
->* Craftable into Glow Grime
+>* Craftable into Glow Grime.
+>* Can be bonemealed into a large Glowshroom if placed on Mossy Grimestone.

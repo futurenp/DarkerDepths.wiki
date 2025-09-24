@@ -76,7 +76,7 @@ The Sandy Catacombs is a desolate wasteland. Petrified roots hang from the ceili
 
 * Void Soul Requiem
 >* A Void Soul 'Binder'. 
->* Can be used to Remove Curses from any gear for 25 experience.
+>* Can be used to Remove Curses from any gear for 25 experience in the anvil.
 >* Interacts with the Paranoia Altar and Death Anchor.
 
 * Void Soul Torch
@@ -87,7 +87,9 @@ The Sandy Catacombs is a desolate wasteland. Petrified roots hang from the ceili
 >* 2.4 attack speed, 5 attack damage, 400 durability.
 >* Right clicking allows the user to dash forward on a 10 second cooldown.
 >* Dashing consumes durability.
->* Can be enchanted with Swift Strike and Quick Dash.
+>* Is unable to perform sweeping edge attacks unlike a normal sword.
+>* New special Stiletto only enchantments, Swift Strike and Quick Dash.
+>* Can be enchanted with all normal sword enchantments except for sweeping edge.
 
 ## Enchantments
 

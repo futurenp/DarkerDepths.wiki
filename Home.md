@@ -5,5 +5,5 @@ Darker Depths is an underground expansion mod that adds biomes, mobs, and many m
 * Sandy Catacombs
 * Molten Cavern
 
-Basic, very little of complexity blocks or items will not be listed in the wiki as their use is self explanatory. 
+Basic blocks or items will not be listed in the wiki as their use is self explanatory. 
 

@@ -9,7 +9,7 @@ Rope
 Petrified Wood
 >* Does not burn
 >* Created when a log is placed over top of a soul fire flame
->>*Soul Campfires and Soul Flames both work
+>>* Soul Campfires and Soul Flames both work
 
 ## Structures
 

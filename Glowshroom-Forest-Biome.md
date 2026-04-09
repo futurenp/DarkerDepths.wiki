@@ -4,32 +4,36 @@
 
 ## Mobs
 
- * Glowshroom Monster
-> * Aggressive rock monster strung together by a mystical life source.
-> * 40HP, 12 attack damage, attack slam takes time to wind up and can be dodged.
->* Drops Glow Grime, Grimestone, and the Glowshroom Cap.
+Glowshroom Monster
+* Aggressive rock monster strung together by a mystical life source.
+* Has passive 1HP/sec healing.
+* 40HP
+* Slam attack does 12HP.
+* Drops Glow Grime, Grimestone, and the Glowshroom Cap (when killed by player only).
+* Naturally aggressive to undead mobs.
 
 ## Unique Blocks/Items
 
-* Glowshroom Cap
-> * When worn, it provides light and the user haste 1.
-> * Can be repaired with Glow Grime.
-> * Obtained by a drop from the Glowshroom Monster.
+Glowshroom Cap
+* When worn, it provides light and the user haste 1.
+* Can be repaired with Glow Grime.
+* Provides no armor.
+* Obtained by killing the Glowshroom Monster.
 
-* Glow Grime
->* Crafted from Glowshrooms, Glowshroom Blocks, dropped from Glimmering Vines and the Glowshroom Monster.
->* Used to craft many items:
->>* Glowshroom Lantern
->>* Glowshroom Lamp
->>* Grimestone
->>* Slime Balls
->>* Glow Ink Sacs
->>* Glowshroom Blocks
+Glow Grime
+* Crafted from Glowshrooms, Glowshroom Blocks, dropped from Glimmering Vines and the Glowshroom Monster.
+* Used to craft many items:
+>* Glowshroom Lantern
+>* Glowshroom Lamp
+>* Grimestone
+>* Slime Balls
+>* Glow Ink Sacs
+>* Glowshroom Blocks
 
-* Glowspurs
->* Spawns commonly as vegetation, this plant grabs a hold of anything inside its claws.
+Glowspurs
+* Spawns commonly as vegetation, this plant grabs a hold of anything inside its claws.
 
-* Glowshrooms
->* Spawns in clusters of 1-3, multiple can be placed in a single block similar to sea pickles. Doing so will increase the light level produced.
->* Craftable into Glow Grime.
->* Can be bonemealed into a large Glowshroom if placed on Mossy Grimestone.
+Glowshrooms
+* Spawns in clusters of 1-3, multiple can be placed in a single block similar to sea pickles. Doing so will increase the light level produced.
+* Craftable into Glow Grime.
+* Can be bonemealed into a large Glowshroom if placed on Mossy Grimestone.

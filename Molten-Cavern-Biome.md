@@ -1,7 +1,7 @@
 ## Generation
 The Molten Cavern is a raging hot biome, where Deepslate has turned into Darkslate and lava can be found in layered pools. Strips of Magma and Tuff carve through the terrain. Geysers, Scorched Remains, Crystal Husks, and Scorchers can be found here.
 
-## Unique Blocks/Items
+## Blocks/Items
 
 Darkslate
 * Dark stone type that is sensitive to heat.
@@ -50,7 +50,7 @@ Block of Scorched Remains
 * Found naturally under Geysers
 * When placed under a Geyser, the Geysers will spread hot ash particles.
 
-## Unique Entities
+## Mobs
 
 Scorcher
 * A large eye that does damage with its fiery stare.
